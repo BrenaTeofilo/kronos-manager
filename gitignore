@@ -1,0 +1,14 @@
+# NetBeans / Ant
+/build/
+/dist/
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+
+# Java
+*.class
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store
